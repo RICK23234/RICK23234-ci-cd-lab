@@ -1,2 +1,2 @@
-FROM nginx:alpine
+FROM nginx:stable@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9
 COPY index.html /usr/share/nginx/html/index.html
